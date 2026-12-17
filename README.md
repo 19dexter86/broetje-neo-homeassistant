@@ -1,6 +1,15 @@
 # Brötje BLW NEO 8 → Home Assistant
 
+[Deutsch](README.de.md) · [MIT License](LICENSE)
+
 A local, read-only Python gateway for the original **BLW NEO 8** air-to-water heat pump. It polls the Web3 controller over RS232 using [HtHeatpump](https://github.com/dstrigl/htheatpump) and publishes 33 measurements and states through MQTT Discovery. No NEO-RKM module or cloud service is required.
+
+## Example dashboards
+
+Illustrative layouts with synthetic readings. The gateway supplies sensors only. Dashboard configuration is site-specific.
+
+![Heating and temperatures](docs/betrieb.png)
+![Power and energy counters](docs/energie.png)
 
 ## Compatibility
 
