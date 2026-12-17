@@ -1,0 +1,22 @@
+[Unit]
+Description=Brötje BLW NEO 8 Messwerterfassung
+After=network-online.target
+Wants=network-online.target
+ConditionPathExists=/etc/broetje-neo.env
+
+[Service]
+User=neo-gateway
+SupplementaryGroups=dialout
+WorkingDirectory=/opt/neo-gateway
+EnvironmentFile=/etc/broetje-neo.env
+ExecStart=/opt/neo-gateway/.venv/bin/python -B -u gateway.py
+Restart=on-failure
+RestartSec=60
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=read-only
+PrivateTmp=yes
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

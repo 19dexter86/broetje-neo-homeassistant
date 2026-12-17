@@ -1,0 +1,137 @@
+interval = 120
+device = ""
+firmware = "3.0.38K"
+broker = ""
+port = 1883
+
+[verified.MP0]
+name = "Temp. Aussen"
+factor = 1.0
+
+[verified.MP1]
+name = "Temp. Aussen verzoegert"
+factor = 1.0
+
+[verified.MP2]
+name = "Temp. Brauchwasser"
+factor = 1.0
+
+[verified.MP3]
+name = "Temp. Vorlauf"
+factor = 1.0
+
+[verified.MP4]
+name = "Temp. Ruecklauf"
+factor = 1.0
+
+[verified.MP5]
+name = "Temp. Pufferspeicher"
+factor = 1.0
+
+[verified.MP52]
+name = "WMZ_Heizung (kWh)"
+factor = 1.0
+
+[verified.MP53]
+name = "Stromz_Heizung (kWh)"
+factor = 1.0
+
+[verified.MP54]
+name = "WMZ_Brauchwasser (kWh)"
+factor = 1.0
+
+[verified.MP55]
+name = "Stromz_Brauchwasser (kWh)"
+factor = 1.0
+
+[verified.MP75]
+name = "Stromz_Gesamt (kWh):"
+factor = 1.0
+
+[verified.MP83]
+name = "Stromz_Leistung (W):"
+factor = 1.0
+
+[verified.MP84]
+name = "WMZ_Gesamt (kWh)"
+factor = 1.0
+
+[verified.MP89]
+name = "WMZ_Leistung (kW)"
+factor = 1000.0
+
+[verified.MP92]
+name = "COP"
+factor = 1.0
+
+[verified.MP30]
+name = "Verdichter"
+factor = 1.0
+
+[verified.MP31]
+name = "Stoerung"
+factor = 1.0
+
+[verified.MP56]
+name = "Verdichteranforderung"
+factor = 1.0
+
+[verified.MP41]
+name = "BSZ Verdichter Schaltungen"
+factor = 1.0
+
+[verified.SP375]
+name = "BSZ Verdichter Schaltung WW"
+factor = 1.0
+
+[verified.SP171]
+name = "BSZ Verdichter Betriebsst. WW"
+factor = 1.0
+
+[verified.SP172]
+name = "BSZ Verdichter Betriebsst. HKR"
+factor = 1.0
+
+[verified.SP173]
+name = "BSZ Verdichter Betriebsst. ges"
+factor = 1.0
+
+[verified.SP10]
+name = "Verdichter_Status"
+factor = 1.0
+
+[verified.MP9]
+name = "Temp. Sauggas"
+factor = 1.0
+
+[verified.MP12]
+name = "Temp. Verdampfung"
+factor = 1.0
+
+[verified.MP13]
+name = "Temp. Kondensation"
+factor = 1.0
+
+[verified.MP15]
+name = "Temp. Heissgas"
+factor = 1.0
+
+[verified.MP20]
+name = "Niederdruck (bar)"
+factor = 1.0
+
+[verified.MP21]
+name = "Hochdruck (bar)"
+factor = 1.0
+
+[verified.MP22]
+name = "Heizkreispumpe"
+factor = 1.0
+
+[verified.MP24]
+name = "EQ Pumpe (Ventilator)"
+factor = 1.0
+
+[verified.MP29]
+name = "Zirkulationspumpe WW"
+factor = 1.0

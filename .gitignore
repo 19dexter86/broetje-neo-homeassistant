@@ -1,0 +1,17 @@
+*
+!/.gitignore
+!/README.md
+!/PARAMETERS.md
+!/requirements.txt
+!/profile.example.toml
+!/neo.service
+!/check.py
+!/probe.py
+!/periods.py
+!/gateway.py
+!/points.py
+!/test_gateway.py
+!/test_periods.py
+!/test_live_profile.py
+!/test_diagnostics.py
+!/LICENSE
